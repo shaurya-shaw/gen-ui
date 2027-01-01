@@ -1,0 +1,29 @@
+/* ============================================================================
+   Revolution Theme Toggle — View Transitions Rules
+   Reveals the live incoming reality directly through the pixel-cloud clip-path
+   so your page content stays 100% visible at every frame.
+   ============================================================================ */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 2147483646;
+}
+
+.revolution-sweep-overlay {
+  view-transition-name: revolution-sweep-overlay;
+}
+
+::view-transition-group(revolution-sweep-overlay),
+::view-transition-old(revolution-sweep-overlay),
+::view-transition-new(revolution-sweep-overlay) {
+  animation: none;
+  z-index: 2147483647;
+}
