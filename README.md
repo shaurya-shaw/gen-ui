@@ -20,6 +20,12 @@ A modular, component-first collection of minimal portfolio UI components powered
 1. **Egyptian Pyramid Stack** — 15 custom rounded-square tech icons stacked in pyramid order, flanked by articulated stickman Egyptian dancers.
 2. **Poker Dealer Stack** — Rotating automatic card dealer in the center dealing 4 crisp white Ace domain cards (Frontend, Backend, Database, AI) with scroll-triggered auto-deal and click-to-recall.
 
+### Part 04 — Miscellaneous (`src/components/miscellaneous/`)
+1. **Wall Signboards** — Individual angled circular social signboards (GitHub, LinkedIn, X, Email with one-click copy, Resume, Instagram) staked into the extreme left and right screen walls with Minimal, Bracket, and Cracked anchor styles plus live edge-pinning.
+
+### Part 05 — Projects (`src/components/projects/`)
+1. **Project Vault Showcase** — Vertically stacked auto-playing video project cards that expand smoothly on hover; clicking **Dive Deeper** shuts minimal architectural sliding doors across the screen, lowers an enlarged video frame on twin ceiling strings with Technologies (left) and Brief (right), and reverses cleanly on close.
+
 ## Getting Started
 
 ```bash

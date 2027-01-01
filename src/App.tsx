@@ -18,8 +18,15 @@ import {
   SweepNavbarDemo,
 } from './components/navbar';
 import { PokerDealerDemo, PyramidStackDemo } from './components/tech-stack';
+import { WallSignboardsDemo } from './components/miscellaneous';
+import { ProjectVaultDemo } from './components/projects';
 
-type PartId = 'theme-toggle' | 'navbar' | 'tech-stack';
+type PartId =
+  | 'theme-toggle'
+  | 'navbar'
+  | 'tech-stack'
+  | 'miscellaneous'
+  | 'projects';
 
 interface LabEntry {
   id: string;
@@ -33,6 +40,8 @@ const LAB_PARTS: { id: PartId; label: string; tag: string }[] = [
   { id: 'theme-toggle', label: 'Theme Toggles', tag: 'PART 01' },
   { id: 'navbar', label: 'Navbars', tag: 'PART 02' },
   { id: 'tech-stack', label: 'Tech Stack', tag: 'PART 03' },
+  { id: 'miscellaneous', label: 'Misc', tag: 'PART 04' },
+  { id: 'projects', label: 'Projects', tag: 'PART 05' },
 ];
 
 /**
@@ -109,11 +118,25 @@ const LAB_COMPONENTS: LabEntry[] = [
     name: 'Poker Dealer',
     Demo: PokerDealerDemo,
   },
+  {
+    id: 'wall-signboards',
+    part: 'miscellaneous',
+    number: '01',
+    name: 'Wall Signboards',
+    Demo: WallSignboardsDemo,
+  },
+  {
+    id: 'project-vault',
+    part: 'projects',
+    number: '01',
+    name: 'Project Vault',
+    Demo: ProjectVaultDemo,
+  },
 ];
 
 export default function App() {
-  const [activePart, setActivePart] = useState<PartId>('tech-stack');
-  const [activeId, setActiveId] = useState('poker-dealer-stack');
+  const [activePart, setActivePart] = useState<PartId>('projects');
+  const [activeId, setActiveId] = useState('project-vault');
 
   const partItems = LAB_COMPONENTS.filter((c) => c.part === activePart);
   const current = partItems.find((c) => c.id === activeId) ?? partItems[0];
