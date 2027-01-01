@@ -1,0 +1,18 @@
+/* ============================================================================
+   Screen-Tear Theme Toggle — Self-Contained View Transitions Rules
+   Splits the live outgoing reality open along jagged stretch marks & tears
+   so your page content stays 100% visible while ripping into the new theme.
+   ============================================================================ */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 2147483646;
+}
