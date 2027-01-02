@@ -67,7 +67,7 @@ function SamplePortfolioPage({ pageId }: { pageId: string }) {
   if (pageId === 'work') {
     return (
       <div
-        className="relative flex h-full w-full flex-col justify-center overflow-hidden bg-amber-50/75 px-6 pb-8 pt-24 text-zinc-900 dark:bg-[#13100b] dark:text-zinc-100"
+        className="relative flex h-full w-full flex-col justify-center overflow-hidden bg-[#fef9ee] px-6 pb-8 pt-24 text-zinc-900 dark:bg-[#13100b] dark:text-zinc-100"
         style={{
           backgroundImage:
             'linear-gradient(to right, rgba(217,119,6,0.08) 1px, transparent 1px), linear-gradient(to bottom, rgba(217,119,6,0.08) 1px, transparent 1px)',
@@ -145,7 +145,7 @@ function SamplePortfolioPage({ pageId }: { pageId: string }) {
   if (pageId === 'lab') {
     return (
       <div
-        className="relative flex h-full w-full flex-col justify-center overflow-hidden bg-cyan-50/80 px-6 pb-8 pt-24 text-slate-900 dark:bg-[#071116] dark:text-cyan-50"
+        className="relative flex h-full w-full flex-col justify-center overflow-hidden bg-[#effbfd] px-6 pb-8 pt-24 text-slate-900 dark:bg-[#071116] dark:text-cyan-50"
         style={{
           backgroundImage:
             'radial-gradient(rgba(6,182,212,0.18) 1px, transparent 1px)',
@@ -207,7 +207,7 @@ function SamplePortfolioPage({ pageId }: { pageId: string }) {
 
   if (pageId === 'about') {
     return (
-      <div className="relative flex h-full w-full flex-col justify-center overflow-hidden bg-emerald-50/75 px-6 pb-8 pt-24 text-zinc-900 dark:bg-[#08130e] dark:text-emerald-50">
+      <div className="relative flex h-full w-full flex-col justify-center overflow-hidden bg-[#effaf4] px-6 pb-8 pt-24 text-zinc-900 dark:bg-[#08130e] dark:text-emerald-50">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-emerald-400/20 blur-3xl dark:bg-emerald-500/15"
@@ -267,7 +267,7 @@ function SamplePortfolioPage({ pageId }: { pageId: string }) {
 
   if (pageId === 'contact') {
     return (
-      <div className="relative flex h-full w-full flex-col items-center justify-center overflow-hidden bg-rose-50/80 px-6 pb-8 pt-24 text-center text-zinc-900 dark:bg-[#150910] dark:text-rose-50">
+      <div className="relative flex h-full w-full flex-col items-center justify-center overflow-hidden bg-[#fef2f4] px-6 pb-8 pt-24 text-center text-zinc-900 dark:bg-[#150910] dark:text-rose-50">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-rose-400/20 blur-3xl dark:bg-rose-500/18"
@@ -302,7 +302,7 @@ function SamplePortfolioPage({ pageId }: { pageId: string }) {
 
   // Default: 'home'
   return (
-    <div className="bg-dot-matrix relative flex h-full w-full flex-col justify-center overflow-hidden bg-indigo-50/55 px-6 pb-8 pt-24 text-zinc-900 dark:bg-[#0b0b14] dark:text-zinc-100">
+    <div className="bg-dot-matrix relative flex h-full w-full flex-col justify-center overflow-hidden bg-[#f5f6ff] px-6 pb-8 pt-24 text-zinc-900 dark:bg-[#0b0b14] dark:text-zinc-100">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-indigo-400/20 blur-3xl dark:bg-violet-500/18"

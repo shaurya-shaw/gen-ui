@@ -175,12 +175,12 @@ export function SweepNavbarViewport({
         className,
       ].join(' ')}
     >
-      {/* Layer 1: Current (Outgoing) Page — sits cleanly underneath until wiped */}
-      <div className="relative z-0 h-full w-full">
+      {/* Layer 1: Current (Outgoing) Page — sits cleanly underneath opaque Layer 2 */}
+      <div className="relative z-0 h-full w-full bg-[var(--bg-canvas)]">
         {renderPage(activeId)}
       </div>
 
-      {/* Layer 2: Incoming Page — revealed top-to-bottom in exact lockstep behind the descending navbar */}
+      {/* Layer 2: Incoming Page — opaque backing + revealed top-to-bottom in exact lockstep */}
       {incomingId && (
         <motion.div
           aria-hidden="true"
@@ -188,11 +188,11 @@ export function SweepNavbarViewport({
             clipPath: incomingClipPath,
             willChange: 'clip-path',
           }}
-          className="pointer-events-none absolute inset-0 z-10"
+          className="pointer-events-none absolute inset-0 z-10 bg-[var(--bg-canvas)]"
         >
           <motion.div
             style={{ y: incomingParallaxY, scale: incomingScale }}
-            className="h-full w-full"
+            className="h-full w-full bg-[var(--bg-canvas)]"
           >
             {renderPage(incomingId)}
           </motion.div>
