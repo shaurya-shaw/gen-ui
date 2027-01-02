@@ -15,6 +15,7 @@ A modular, component-first collection of minimal portfolio UI components powered
 1. **Sweep Navbar** — Minimal floating navbar that sweeps smoothly from top to bottom, painting the clicked page directly behind it.
 2. **Hanging Bubble Navbar** — Individual suspended glass/soap/editorial/incursion bubbles on flexible quadratic Bézier SVG strings with rubber-band stretch and spring bounce-back.
 3. **Cat-Flip Navbar** — Corner-peeking pixel cat that swats the page into a 180° 3D Book-Page Turn or Playing-Card Flip.
+4. **Stickman Rope-Scroll Navbar** — Single-page portfolio navbar where hovering reveals an articulated vector stickman gripping an inclined rope from a top-center pulley behind the navbar, pulling hand-over-hand to scroll down or releasing rope to scroll up before vanishing cleanly.
 
 ### Part 03 — Tech Stack (`src/components/tech-stack/`)
 1. **Egyptian Pyramid Stack** — 15 custom rounded-square tech icons stacked in pyramid order, flanked by articulated stickman Egyptian dancers.

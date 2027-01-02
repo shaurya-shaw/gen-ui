@@ -15,6 +15,7 @@ import {
 import {
   CatFlipNavbarDemo,
   HangingBubbleNavDemo,
+  RopeScrollNavbarDemo,
   SweepNavbarDemo,
 } from './components/navbar';
 import { PokerDealerDemo, PyramidStackDemo } from './components/tech-stack';
@@ -105,6 +106,13 @@ const LAB_COMPONENTS: LabEntry[] = [
     Demo: CatFlipNavbarDemo,
   },
   {
+    id: 'rope-scroll-navbar',
+    part: 'navbar',
+    number: '04',
+    name: 'Rope Scroll',
+    Demo: RopeScrollNavbarDemo,
+  },
+  {
     id: 'pyramid-stack',
     part: 'tech-stack',
     number: '01',
@@ -142,8 +150,8 @@ const LAB_COMPONENTS: LabEntry[] = [
 ];
 
 export default function App() {
-  const [activePart, setActivePart] = useState<PartId>('miscellaneous');
-  const [activeId, setActiveId] = useState('pixel-bench-fisher');
+  const [activePart, setActivePart] = useState<PartId>('navbar');
+  const [activeId, setActiveId] = useState('rope-scroll-navbar');
 
   const partItems = LAB_COMPONENTS.filter((c) => c.part === activePart);
   const current = partItems.find((c) => c.id === activeId) ?? partItems[0];
