@@ -18,7 +18,7 @@ import {
   SweepNavbarDemo,
 } from './components/navbar';
 import { PokerDealerDemo, PyramidStackDemo } from './components/tech-stack';
-import { WallSignboardsDemo } from './components/miscellaneous';
+import { PixelBenchFisherDemo, WallSignboardsDemo } from './components/miscellaneous';
 import { ProjectVaultDemo } from './components/projects';
 
 type PartId =
@@ -126,6 +126,13 @@ const LAB_COMPONENTS: LabEntry[] = [
     Demo: WallSignboardsDemo,
   },
   {
+    id: 'pixel-bench-fisher',
+    part: 'miscellaneous',
+    number: '02',
+    name: 'Bench Fisher',
+    Demo: PixelBenchFisherDemo,
+  },
+  {
     id: 'project-vault',
     part: 'projects',
     number: '01',
@@ -135,8 +142,8 @@ const LAB_COMPONENTS: LabEntry[] = [
 ];
 
 export default function App() {
-  const [activePart, setActivePart] = useState<PartId>('projects');
-  const [activeId, setActiveId] = useState('project-vault');
+  const [activePart, setActivePart] = useState<PartId>('miscellaneous');
+  const [activeId, setActiveId] = useState('pixel-bench-fisher');
 
   const partItems = LAB_COMPONENTS.filter((c) => c.part === activePart);
   const current = partItems.find((c) => c.id === activeId) ?? partItems[0];

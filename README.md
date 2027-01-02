@@ -22,6 +22,7 @@ A modular, component-first collection of minimal portfolio UI components powered
 
 ### Part 04 — Miscellaneous (`src/components/miscellaneous/`)
 1. **Wall Signboards** — Individual angled circular social signboards (GitHub, LinkedIn, X, Email with one-click copy, Resume, Instagram) staked into the extreme left and right screen walls with Minimal, Bracket, and Cracked anchor styles plus live edge-pinning.
+2. **Pixel Bench Fisher** — Wide atmospheric back-view pixel-art banner of a person sitting on a lakeside wooden bench fishing calmly beneath a floating `"looking for opportunities..."` thought cloud, shifting automatically between golden afternoon (Light) and moonlit midnight with a glowing lantern (Dark).
 
 ### Part 05 — Projects (`src/components/projects/`)
 1. **Project Vault Showcase** — Vertically stacked auto-playing video project cards that expand smoothly on hover; clicking **Dive Deeper** shuts minimal architectural sliding doors across the screen, lowers an enlarged video frame on twin ceiling strings with Technologies (left) and Brief (right), and reverses cleanly on close.
